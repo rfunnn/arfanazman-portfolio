@@ -1,0 +1,93 @@
+{
+  "projects": [
+    {
+      "num": "01",
+      "title": "Ekadku",
+      "desc": "Digital invitation platform for events — allows users to create, customise, and share beautiful e-invitations online. Built as a full product from design to deployment.",
+      "tags": ["Web App", "SaaS", "Digital Invitation", "Events"],
+      "live": true,
+      "url": "https://ekadku.com"
+    },
+    {
+      "num": "02",
+      "title": "TAKT Display System",
+      "desc": "Real-time production monitoring system for aircraft composite manufacturing lines — tracks TAKT cycle performance, enables dynamic dashboard visualisation, and integrates hardware with software for full shop floor visibility.",
+      "tags": ["NestJS", "Next.js", "MQTT", "MongoDB", "IoT"],
+      "live": false
+    },
+    {
+      "num": "03",
+      "title": "Authentication Platform",
+      "desc": "Centralised authentication service shared across internal applications — features JWT session management, email MFA, role-based access control, audit logging, rate limiting, and secure access request workflows.",
+      "tags": ["NestJS", "MySQL", "Prisma", "JWT", "MFA"],
+      "live": false
+    },
+    {
+      "num": "04",
+      "title": "Forecast Matrix",
+      "desc": "Automated chemical demand planning system that reduced forecast preparation time from 30 minutes to 5 minutes — an 83% improvement — while significantly improving inventory accuracy.",
+      "tags": ["NestJS", "Next.js", "MySQL", "Automation"],
+      "live": false
+    },
+    {
+      "num": "05",
+      "title": "System of Need (SON)",
+      "desc": "Project management platform with automated approval workflows, email notifications, timeline tracking, audit logging, and blueprint management — reducing approval time while improving full project traceability.",
+      "tags": ["NestJS", "Next.js", "MongoDB", "Workflow"],
+      "live": false
+    },
+    {
+      "num": "06",
+      "title": "Road Traffic Management System",
+      "desc": "Edge computing suite for 6 live clients — covers fault alerting via Telegram, RTSP video recording, traffic statistics, live WebRTC streaming, and a data bridge between on-site edge PCs and the central backend.",
+      "tags": ["Python", "MQTT", "WebRTC", "GStreamer", "MongoDB"],
+      "live": false
+    },
+    {
+      "num": "07",
+      "title": "Flight Information Display System",
+      "desc": "Scalable flight information service with real-time data updates via MQTT, RESTful API endpoints built on NestJS, and seamless frontend integration for live display synchronisation.",
+      "tags": ["NestJS", "MQTT", "REST API", "Node.js"],
+      "live": false
+    }
+  ],
+  "skills": [
+    { "name": "Languages",               "idx": "01", "tags": ["JavaScript", "TypeScript", "Python", "C#"] },
+    { "name": "Web & Frameworks",         "idx": "02", "tags": ["NestJS", "Next.js", "Angular", "React", "Tailwind CSS"] },
+    { "name": "Databases",               "idx": "03", "tags": ["MongoDB", "PostgreSQL", "MySQL", "Prisma ORM"] },
+    { "name": "IoT & Edge Computing",     "idx": "04", "tags": ["MQTT", "WebRTC", "GStreamer", "RTSP", "OpenCV"] },
+    { "name": "Microsoft Power Platform", "idx": "05", "tags": ["Power Apps", "Power BI", "Power Automate"] },
+    { "name": "Tools & Practices",        "idx": "06", "tags": ["REST APIs", "WebSocket", "Git", "Jira", "Linux", "Agile / Scrum"] }
+  ],
+  "experiences": [
+    {
+      "period": "June 2025 — Present",
+      "role": "Full Stack Developer",
+      "company": "CTRM Aero Composites — Melaka",
+      "desc": "Designing and delivering enterprise systems for aerospace composite manufacturing — including the TAKT Display System, Andon Light System, Authentication Platform, Forecast Matrix, and System of Need. Building with NestJS, Next.js, MongoDB, MySQL, MQTT, and QAD. Working closely with clients and cross-functional teams in an Agile environment.",
+      "active": true
+    },
+    {
+      "period": "Aug 2023 — June 2025",
+      "role": "Software Engineer",
+      "company": "LED Vision — Melaka",
+      "desc": "Maintained road traffic management dashboards for 6 live clients. Developed edge computing solutions covering video recording, live streaming (WebRTC), license plate recognition, fault detection, and data bridging. Built and maintained APIs for a Flight Information Display System. Performed on-site deployment and hardware configuration including edge PCs, AI cameras, and routers.",
+      "active": false
+    },
+    {
+      "period": "July 2022 — Sep 2022",
+      "role": "Software Developer Intern",
+      "company": "Infomag Engineering — Melaka",
+      "desc": "Built a Power Apps mobile application for site request management. Developed new automation features using ASP.NET, Blazor, and Azure. Wrote software requirements specifications (SRS) and contributed to code reviews and quality standards.",
+      "active": false
+    },
+    {
+      "period": "Sept 2019 — Aug 2023",
+      "role": "Bachelor of Computer Engineering (Honours)",
+      "company": "Universiti Teknikal Malaysia Melaka (UTeM)",
+      "desc": "Cumulative GPA: 3.20. Specialised in computer engineering with a focus on software systems, networking, and embedded computing.",
+      "active": false,
+      "isEdu": true
+    }
+  ]
+}
