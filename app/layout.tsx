@@ -20,25 +20,87 @@ const ibmPlexMono = IBM_Plex_Mono({
   variable: '--font-ibm-plex-mono',
 })
 
+const siteUrl = 'https://arfanazman-portfolio.ekadku.com'
+
 export const metadata: Metadata = {
-  title: 'Arfan Azman — Full Stack Developer',
+  metadataBase: new URL(siteUrl),
+  title: {
+    default: 'Arfan Azman — Full Stack Developer',
+    template: '%s | Arfan Azman',
+  },
   description:
-    'Software Engineer with 5+ years building enterprise systems, IoT integrations, and scalable web applications.',
+    'Arfan Azman is a Full Stack Developer with 5+ years building enterprise systems, IoT integrations, and scalable web applications. Based in Malaysia.',
+  keywords: [
+    'Arfan Azman',
+    'arfan azman',
+    'Full Stack Developer',
+    'Software Engineer',
+    'Malaysia',
+    'Next.js',
+    'React',
+    'TypeScript',
+    'portfolio',
+  ],
+  authors: [{ name: 'Arfan Azman', url: siteUrl }],
+  creator: 'Arfan Azman',
   openGraph: {
     title: 'Arfan Azman — Full Stack Developer',
     description:
-      'Software Engineer with 5+ years building enterprise systems, IoT integrations, and scalable web applications.',
-    url: 'https://arfanazman.dev',
+      'Arfan Azman is a Full Stack Developer with 5+ years building enterprise systems, IoT integrations, and scalable web applications. Based in Malaysia.',
+    url: siteUrl,
     siteName: 'Arfan Azman',
     locale: 'en_MY',
     type: 'website',
   },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Arfan Azman — Full Stack Developer',
+    description:
+      'Arfan Azman is a Full Stack Developer with 5+ years building enterprise systems, IoT integrations, and scalable web applications.',
+    creator: '@arfanazman',
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
+  },
+  alternates: {
+    canonical: siteUrl,
+  },
+}
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: 'Arfan Azman',
+  url: 'https://arfanazman-portfolio.ekadku.com',
+  jobTitle: 'Full Stack Developer',
+  description:
+    'Full Stack Developer with 5+ years building enterprise systems, IoT integrations, and scalable web applications.',
+  sameAs: [
+    'https://github.com/arfanazman',
+    'https://linkedin.com/in/arfanazman',
+  ],
+  knowsAbout: ['Next.js', 'React', 'TypeScript', 'Node.js', 'IoT', 'Enterprise Systems'],
+  nationality: 'Malaysian',
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${syne.variable} ${ibmPlexMono.variable}`}>
-      <body>{children}</body>
+      <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+        {children}
+      </body>
     </html>
   )
 }
