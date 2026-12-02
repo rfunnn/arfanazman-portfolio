@@ -1,5 +1,6 @@
 'use client'
 import { useRef, useEffect } from 'react'
+import Image from 'next/image'
 import AnimatedName from './AnimatedName'
 import Particles from './Particles'
 import TypewriterText from './TypewriterText'
@@ -62,7 +63,14 @@ export default function Hero() {
         <div className="hero-photo">
           <div className="hero-circle">
             <div className="hero-circle-glow" />
-            <span className="hero-circle-initials">AA</span>
+            <Image
+              src="/profile-image.jpeg"
+              alt="Arfan Azman"
+              fill
+              sizes="(max-width: 768px) 200px, 290px"
+              className="hero-profile-img"
+              priority
+            />
           </div>
 
           <div className="hero-btns">

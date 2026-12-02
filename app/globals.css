@@ -173,6 +173,10 @@ body::before {
   color: rgba(255,255,255,.07); letter-spacing: -.05em;
   position: relative; z-index: 1;
 }
+.hero-profile-img {
+  object-fit: cover;
+  object-position: center top;
+}
 
 /* pill buttons */
 .hero-btns {
