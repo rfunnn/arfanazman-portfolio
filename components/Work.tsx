@@ -41,43 +41,39 @@ export default function Work() {
             }}
             style={{ transformStyle: 'preserve-3d' }}
           >
-            <div
-              className="proj-card"
-              onMouseMove={onTilt}
-              onMouseLeave={onUntilt}
+            <a
+              href={p.url ?? undefined}
+              target={p.url ? '_blank' : undefined}
+              rel={p.url ? 'noopener noreferrer' : undefined}
+              style={{ textDecoration: 'none', display: 'block', cursor: p.url ? 'pointer' : 'default' }}
             >
-              {p.live ? (
-                <div className="proj-header">
+              <div
+                className="proj-card"
+                onMouseMove={onTilt}
+                onMouseLeave={onUntilt}
+              >
+                {p.live ? (
+                  <div className="proj-header">
+                    <div className="proj-num">{p.num}</div>
+                    <span className="live-badge">
+                      <span className="live-dot" />
+                      Live
+                    </span>
+                  </div>
+                ) : (
                   <div className="proj-num">{p.num}</div>
-                  <span className="live-badge">
-                    <span className="live-dot" />
-                    Live
-                  </span>
+                )}
+
+                <h3 className="proj-title">{p.title}</h3>
+                <p className="proj-desc">{p.desc}</p>
+
+                <div className="proj-tags">
+                  {p.tags.map(t => <span key={t} className="tag">{t}</span>)}
                 </div>
-              ) : (
-                <div className="proj-num">{p.num}</div>
-              )}
 
-              <h3 className="proj-title">{p.title}</h3>
-              <p className="proj-desc">{p.desc}</p>
-
-              <div className="proj-tags">
-                {p.tags.map(t => <span key={t} className="tag">{t}</span>)}
-              </div>
-
-              {p.url ? (
-                <a
-                  href={p.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  style={{ textDecoration: 'none' }}
-                >
-                  <span className="proj-arrow">↗</span>
-                </a>
-              ) : (
                 <span className="proj-arrow">↗</span>
-              )}
-            </div>
+              </div>
+            </a>
           </motion.div>
         ))}
       </div>
