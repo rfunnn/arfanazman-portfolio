@@ -10,41 +10,49 @@
     },
     {
       "num": "02",
+      "title": "GuntingLab",
+      "desc": "AI virtual hairstyle assistant for barbershops in Malaysia — customers take a selfie and preview 77 men's haircut styles on their own face in a 360° view (front, side and back) before the cut, so the barber knows exactly what they want.",
+      "tags": ["Mobile App", "AI", "Expo", "React Native"],
+      "live": true,
+      "url": "https://www.guntinglab.my"
+    },
+    {
+      "num": "03",
       "title": "TAKT Display System",
       "desc": "Real-time production monitoring system for aircraft composite manufacturing lines — tracks TAKT cycle performance, enables dynamic dashboard visualisation, and integrates hardware with software for full shop floor visibility.",
       "tags": ["NestJS", "Next.js", "MQTT", "MongoDB", "IoT"],
       "live": false
     },
     {
-      "num": "03",
+      "num": "04",
       "title": "Authentication Platform",
       "desc": "Centralised authentication service shared across internal applications — features JWT session management, email MFA, role-based access control, audit logging, rate limiting, and secure access request workflows.",
       "tags": ["NestJS", "MySQL", "Prisma", "JWT", "MFA"],
       "live": false
     },
     {
-      "num": "04",
+      "num": "05",
       "title": "Forecast Matrix",
       "desc": "Automated chemical demand planning system that reduced forecast preparation time from 30 minutes to 5 minutes — an 83% improvement — while significantly improving inventory accuracy.",
       "tags": ["NestJS", "Next.js", "MySQL", "Automation"],
       "live": false
     },
     {
-      "num": "05",
+      "num": "06",
       "title": "System of Need (SON)",
       "desc": "Project management platform with automated approval workflows, email notifications, timeline tracking, audit logging, and blueprint management — reducing approval time while improving full project traceability.",
       "tags": ["NestJS", "Next.js", "MongoDB", "Workflow"],
       "live": false
     },
     {
-      "num": "06",
+      "num": "07",
       "title": "Road Traffic Management System",
       "desc": "Edge computing suite for 6 live clients — covers fault alerting via Telegram, RTSP video recording, traffic statistics, live WebRTC streaming, and a data bridge between on-site edge PCs and the central backend.",
       "tags": ["Python", "MQTT", "WebRTC", "GStreamer", "MongoDB"],
       "live": false
     },
     {
-      "num": "07",
+      "num": "08",
       "title": "Flight Information Display System",
       "desc": "Scalable flight information service with real-time data updates via MQTT, RESTful API endpoints built on NestJS, and seamless frontend integration for live display synchronisation.",
       "tags": ["NestJS", "MQTT", "REST API", "Node.js"],
