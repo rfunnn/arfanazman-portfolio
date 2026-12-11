@@ -77,18 +77,53 @@ export const metadata: Metadata = {
 
 const jsonLd = {
   '@context': 'https://schema.org',
-  '@type': 'Person',
-  name: 'Arfan Azman',
-  url: siteUrl,
-  jobTitle: 'Full Stack Developer',
-  description:
-    'Full Stack Developer with 5+ years building enterprise systems, IoT integrations, and scalable web applications.',
-  sameAs: [
-    'https://github.com/arfanazman',
-    'https://linkedin.com/in/arfanazman',
+  '@graph': [
+    {
+      '@type': 'Person',
+      '@id': `${siteUrl}/#person`,
+      name: 'Arfan Azman',
+      url: siteUrl,
+      image: `${siteUrl}/profile-image.jpeg`,
+      jobTitle: 'Full Stack Developer',
+      description:
+        'Full Stack Developer with 5+ years building enterprise systems, IoT integrations, and scalable web applications.',
+      worksFor: {
+        '@type': 'Organization',
+        name: 'CTRM Aero Composites',
+      },
+      alumniOf: {
+        '@type': 'CollegeOrUniversity',
+        name: 'Universiti Teknikal Malaysia Melaka (UTeM)',
+      },
+      sameAs: ['https://www.linkedin.com/in/arfanazman'],
+      knowsAbout: [
+        'Next.js',
+        'NestJS',
+        'React',
+        'TypeScript',
+        'Node.js',
+        'IoT',
+        'MQTT',
+        'Enterprise Systems',
+      ],
+      nationality: 'Malaysian',
+      address: {
+        '@type': 'PostalAddress',
+        addressRegion: 'Melaka',
+        addressCountry: 'MY',
+      },
+    },
+    {
+      '@type': 'WebSite',
+      '@id': `${siteUrl}/#website`,
+      url: siteUrl,
+      name: 'Arfan Azman',
+      description:
+        'Portfolio of Arfan Azman, a Full Stack Developer based in Malaysia.',
+      publisher: { '@id': `${siteUrl}/#person` },
+      inLanguage: 'en-MY',
+    },
   ],
-  knowsAbout: ['Next.js', 'React', 'TypeScript', 'Node.js', 'IoT', 'Enterprise Systems'],
-  nationality: 'Malaysian',
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
