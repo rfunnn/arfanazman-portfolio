@@ -20,7 +20,7 @@ const ibmPlexMono = IBM_Plex_Mono({
   variable: '--font-ibm-plex-mono',
 })
 
-const siteUrl = 'https://arfanazman-portfolio.ekadku.com'
+const siteUrl = 'https://arfanazman.my'
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -79,7 +79,7 @@ const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Person',
   name: 'Arfan Azman',
-  url: 'https://arfanazman-portfolio.ekadku.com',
+  url: siteUrl,
   jobTitle: 'Full Stack Developer',
   description:
     'Full Stack Developer with 5+ years building enterprise systems, IoT integrations, and scalable web applications.',
