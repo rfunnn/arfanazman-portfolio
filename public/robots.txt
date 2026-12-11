@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /config
+Disallow: /api/
 
 Sitemap: https://arfanazman.my/sitemap.xml
